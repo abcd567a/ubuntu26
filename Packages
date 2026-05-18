@@ -1,0 +1,78 @@
+Package: dump1090-fa
+Version: 11.0
+Architecture: amd64
+Maintainer: Oliver Jowett <oliver.jowett@flightaware.com>
+Installed-Size: 12226
+Depends: libbladerf2 (>= 0.2024.05), libc6 (>= 2.43), libhackrf0 (>= 0.9.2), liblimesuite23.11-1 (>= 23.11.0+dfsg), libncurses6 (>= 6), librtlsdr0, libsoapysdr0.8 (>= 0.8.1), libtinfo6 (>= 6), adduser, lighttpd
+Filename: ./dump1090-fa_11.0_amd64.deb
+Size: 2413922
+MD5sum: a4fec519f2981c748a10fe7c3e90605c
+SHA1: bec5bf91f3b0bba4459673d575392625d2c57819
+SHA256: 07578df6a1a3a5f422b1b9a9d77aca58acb972a304b310afa4c476dd18bd0cbd
+Section: embedded
+Priority: extra
+Homepage: http://www.flightaware.com/
+Description: FlightAware ADS-B Ground Station System for SDRs
+ Networked Aviation Mode S / ADS-B decoder/translator with support
+ for RTL-SDR, BladeRF, HackRF, and LimeSDR software defined radio USB
+ device support.
+
+Package: dump978-fa
+Version: 11.0
+Architecture: amd64
+Maintainer: Oliver Jowett <oliver.jowett@flightaware.com>
+Installed-Size: 709
+Depends: libboost-program-options1.90.0 (>= 1.90.0), libc6 (>= 2.42), libgcc-s1 (>= 3.3.1), libsoapysdr0.8 (>= 0.8.1), libstdc++6 (>= 14), adduser, skyaware978, soapysdr-module-rtlsdr
+Filename: ./dump978-fa_11.0_amd64.deb
+Size: 253574
+MD5sum: 4742b5b0b8363ace80acdb4ee1630816
+SHA1: fae27777ecc14cdca94d37d2915422833990b470
+SHA256: 633245444ac1de0bea5649172ca590d22cc3650d266d625e9ab7ebf2a549828e
+Section: embedded
+Priority: extra
+Homepage: http://www.flightaware.com/
+Description: ADS-B UAT Ground Station System
+ .
+ FlightAware's SDR decoder for UAT ADS-B messages on 978MHz.
+
+Package: piaware
+Version: 11.0
+Architecture: amd64
+Maintainer: FlightAware Developers <adsb-devs@flightaware.com>
+Installed-Size: 23921
+Depends: libboost-program-options1.90.0 (>= 1.90.0), libc6 (>= 2.43), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 14), libtcl8.6 (>= 8.6.0), net-tools, iproute2, tclx8.4, tcl8.6, tcllib, tcl-tls (>= 1.7.22-2+fa1), itcl3, rsyslog
+Suggests: dump1090-fa, dump978-fa
+Conflicts: fa-mlat-client
+Replaces: fa-mlat-client
+Filename: ./piaware_11.0_amd64.deb
+Size: 8169050
+MD5sum: 43537db9b9a356ae4ce385445b095dee
+SHA1: ed2f1da7c89f725e6a5a45ce001457060ff08444
+SHA256: 9d96d1fb544189c70f619be9cd7c2d8cf5e470cb9a5de54f8187871bb0385f41
+Section: embedded
+Priority: extra
+Homepage: https://github.com/flightaware
+Description: Open Aviation Data Exchange Protocol for ADS-B FlightFeeders
+  The client-side portion of fa_adept that sends aviation data via TCL sockets.
+
+Package: skyaware978
+Source: dump978-fa
+Version: 11.0
+Architecture: amd64
+Maintainer: Oliver Jowett <oliver.jowett@flightaware.com>
+Installed-Size: 14927
+Depends: libboost-filesystem1.90.0 (>= 1.90.0), libboost-program-options1.90.0 (>= 1.90.0), libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 14), adduser, lighttpd
+Breaks: skyview978 (<< 3.7.2~)
+Replaces: skyview978 (<< 3.7.2~)
+Filename: ./skyaware978_11.0_amd64.deb
+Size: 2791956
+MD5sum: 151031fc884fe288bd36e57eb020741d
+SHA1: f1dae0e4761083ca3e628d51aa567d63f853640a
+SHA256: 59baec416b3cbf4f8794bd1dd81c38be60abfb29adb6a3027aec20a4c43c0d53
+Section: embedded
+Priority: extra
+Homepage: http://www.flightaware.com/
+Description: Local web interface for dump978
+ .
+ Provides a web interface to display aircraft data received from dump978.
+
